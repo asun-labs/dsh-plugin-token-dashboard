@@ -15,7 +15,7 @@
 ## Requirements
 
 - Node.js `^22.19.0` or `>=24.0.0`
-- DeepSeek Harness `0.1.7` prerelease line
+- DeepSeek Harness `0.3.0-rc.4` or the `0.1.7` prerelease line
 
 ## Install
 
